@@ -1,0 +1,5 @@
+PRAGMA integrity_check;
+PRAGMA page_count;
+PRAGMA freelist_count;
+.backup 'backup.db'
+PRAGMA journal_mode = WAL;
